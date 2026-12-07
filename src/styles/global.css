@@ -10,8 +10,8 @@
   --success: #1f7a4d;
   --radius: 14px;
   --max: 1080px;
-  --font-display: "Space Grotesk", system-ui, sans-serif;
-  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Bebas Neue", Impact, "Arial Narrow", sans-serif;
+  --font-body: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -257,3 +257,54 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
 .footer-grid a { text-decoration: none; }
 .footer-grid a:hover { color: var(--ink); text-decoration: underline; }
 .footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+
+/* ---------- Typography: Bebas Neue (headlines) + Montserrat (body) ---------- */
+/* Bebas Neue ships one weight (400) and is all caps + condensed, so headings get
+   more size, tighter line-height and slightly open tracking instead of bold. */
+body { font-size: 16px; line-height: 1.7; }
+h1, h2, h3 { font-weight: 400; letter-spacing: .01em; line-height: .95; }
+h1 { font-size: clamp(3.2rem, 10vw, 6.5rem); }
+h2 { font-size: clamp(2.4rem, 6vw, 3.8rem); }
+h3 { font-size: 1.7rem; }
+.hero h1 { max-width: 12ch; }
+.page-head h1 { font-size: clamp(2.8rem, 8vw, 5.2rem); }
+.case h2 { font-size: 2.1rem; }
+.service h2 { font-size: clamp(2rem, 4.5vw, 2.8rem); }
+.project-body h3 { font-size: 1.65rem; }
+.quote blockquote { font-size: 1rem; }
+.logo { font-weight: 400; font-size: 1.75rem; letter-spacing: .02em; line-height: 1; }
+.card .num, .steps li::before { font-weight: 400; font-size: 1.25rem; letter-spacing: .04em; }
+.fact strong { font-weight: 400; font-size: 2rem; letter-spacing: .02em; line-height: 1.05; }
+.metrics strong { font-weight: 400; font-size: 2.4rem; }
+.project-cover-fallback span { font-weight: 400; font-size: 1.6rem; letter-spacing: .02em; }
+/* Body-font labels keep their own style */
+.stack h3, .service h3, .footer-grid h2 { font-family: var(--font-body); font-weight: 600; letter-spacing: .1em; line-height: 1.3; }
+.stack h3 { letter-spacing: 0; font-size: 1rem; }
+.gb-feed h3 { font-size: 1.6rem; }
+
+/* ---------- Video editing showcase (Work page) ---------- */
+.video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.25rem; align-items: start; }
+.video-item { margin: 0; display: grid; gap: .65rem; }
+.video-item.horizontal { grid-column: span 2; }
+@media (max-width: 560px) { .video-item.horizontal { grid-column: auto; } }
+.video-facade, .video-frame {
+  position: relative; display: block; width: 100%; aspect-ratio: 9 / 16;
+  border: 0; padding: 0; border-radius: var(--radius); overflow: hidden;
+  background: var(--ink); cursor: pointer;
+}
+.video-item.horizontal .video-facade, .video-item.horizontal .video-frame { aspect-ratio: 16 / 9; }
+.video-item.square .video-facade, .video-item.square .video-frame { aspect-ratio: 1 / 1; }
+.video-facade img { width: 100%; height: 100%; object-fit: cover; opacity: .9; transition: opacity .2s ease; }
+.video-facade:hover img { opacity: 1; }
+.video-facade .play {
+  position: absolute; inset: 0; margin: auto; width: 64px; height: 64px; border-radius: 50%;
+  background: var(--accent); box-shadow: 0 8px 24px rgb(0 0 0 / .25); transition: transform .2s ease;
+}
+.video-facade .play::after {
+  content: ""; position: absolute; left: 25px; top: 20px;
+  border-style: solid; border-width: 12px 0 12px 20px; border-color: transparent transparent transparent #fff;
+}
+.video-facade:hover .play { transform: scale(1.08); }
+.video-item figcaption { display: grid; gap: .15rem; }
+.video-item figcaption strong { font-size: .98rem; }
+.video-item figcaption span { color: var(--muted); font-size: .88rem; }

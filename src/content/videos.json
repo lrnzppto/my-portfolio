@@ -1,0 +1,128 @@
+[
+  {
+    "id": "random-thought",
+    "title": "Instagram Reel: Random Thought",
+    "description": "Vertical short-form edit",
+    "url": "https://drive.google.com/file/d/1Od9E-vth3V9_KMxJm9ER0OaYOS1Ut8fU/view",
+    "orientation": "vertical",
+    "order": 1,
+    "draft": false
+  },
+  {
+    "id": "instagram-edit",
+    "title": "Instagram Reel edit",
+    "description": "Vertical short-form edit",
+    "url": "https://drive.google.com/file/d/1EFyERdNzZTP_GZcyDfkRusKQeGS0uOiH/view",
+    "orientation": "vertical",
+    "order": 2,
+    "draft": false
+  },
+  {
+    "id": "bts-2",
+    "title": "Behind the scenes 2.0",
+    "description": "Vertical short-form edit",
+    "url": "https://drive.google.com/file/d/1j_Y-DPkOb22GHo-stVNgyZiMlYwMPsve/view",
+    "orientation": "vertical",
+    "order": 3,
+    "draft": false
+  },
+  {
+    "id": "script-1",
+    "title": "Script 1 (re-edited)",
+    "description": "Vertical short-form edit",
+    "url": "https://drive.google.com/file/d/1tejtg8zduYBqQosrLbZhqSlLP5UNFyt8/view",
+    "orientation": "vertical",
+    "order": 4,
+    "draft": false
+  },
+  {
+    "id": "mos-ch1",
+    "title": "Moving on Strong: Chapter 1",
+    "description": "Long-form edit",
+    "url": "https://drive.google.com/file/d/1k4I69AUdvE6kdo9tVo5arwPdgY0MUqC7/view",
+    "orientation": "horizontal",
+    "order": 5,
+    "draft": false
+  },
+  {
+    "id": "mos-ch2",
+    "title": "Moving on Strong: Chapter 2",
+    "description": "Long-form edit",
+    "url": "https://drive.google.com/file/d/1y1KS1AmZv6Gq14tqEiOMjzNcEBvq-xKI/view",
+    "orientation": "horizontal",
+    "order": 6,
+    "draft": false
+  },
+  {
+    "id": "clarity-3",
+    "title": "Clarity Lab 3",
+    "description": "Horizontal edit",
+    "url": "https://drive.google.com/file/d/1JhoGV2R9-MoChg3uq3i5D9x8qLi1k-UD/view",
+    "orientation": "horizontal",
+    "order": 7,
+    "draft": false
+  },
+  {
+    "id": "clarity-4",
+    "title": "Clarity Lab 4",
+    "description": "Horizontal edit",
+    "url": "https://drive.google.com/file/d/1nMiF2clwhjhwxgFVxeZu9jN-k9K_hdg-/view",
+    "orientation": "horizontal",
+    "order": 8,
+    "draft": false
+  },
+  {
+    "id": "cherished-3",
+    "title": "Cherished Day 3",
+    "description": "Horizontal edit",
+    "url": "https://drive.google.com/file/d/10ZA-G0KevGCdxAVlVL1lmit_qhGsadzr/view",
+    "orientation": "horizontal",
+    "order": 9,
+    "draft": false
+  },
+  {
+    "id": "mos-1",
+    "title": "Moving on Strong",
+    "description": "Long-form edit",
+    "url": "https://drive.google.com/file/d/1_Vzmj1Mg64AecVMjDlWFfTePklA412Y7/view",
+    "orientation": "horizontal",
+    "order": 10,
+    "draft": true
+  },
+  {
+    "id": "clarity-1",
+    "title": "Clarity Lab 1",
+    "description": "Horizontal edit",
+    "url": "https://drive.google.com/file/d/186WW-yoJjrM6cnHWlsoECcmGo4yoQW6Y/view",
+    "orientation": "horizontal",
+    "order": 11,
+    "draft": true
+  },
+  {
+    "id": "cherished-1",
+    "title": "Cherished Day 1",
+    "description": "Horizontal edit",
+    "url": "https://drive.google.com/file/d/1vKpbh_SZoBdBRUbEDHuB7n2-I_SGksYC/view",
+    "orientation": "horizontal",
+    "order": 12,
+    "draft": true
+  },
+  {
+    "id": "cherished-2",
+    "title": "Cherished Day 2",
+    "description": "Horizontal edit",
+    "url": "https://drive.google.com/file/d/1CeHMs_QCPrV7w12PIDpU7nJkBHT6gz7P/view",
+    "orientation": "horizontal",
+    "order": 13,
+    "draft": true
+  },
+  {
+    "id": "youtube-edit",
+    "title": "YouTube edit",
+    "description": "Horizontal edit",
+    "url": "https://drive.google.com/file/d/1J7kZHk51qKKDtPerq5TVh8tFPcEPNKDR/view",
+    "orientation": "horizontal",
+    "order": 14,
+    "draft": true
+  }
+]

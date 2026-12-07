@@ -86,4 +86,19 @@ const testimonials = defineCollection({
   }),
 });
 
-export const collections = { services, projects, faq, testimonials };
+// Video editing samples. Paste a Google Drive share link per video
+// (sharing must be "Anyone with the link"). Order controls position; draft hides it.
+const videos = defineCollection({
+  loader: file('src/content/videos.json'),
+  schema: z.object({
+    title: z.string(),
+    description: z.string().optional(),
+    url: z.string().url(),
+    orientation: z.enum(['vertical', 'horizontal', 'square']).default('vertical'),
+    thumbnail: z.string().optional(),
+    order: z.number().default(100),
+    draft: z.boolean().default(false),
+  }),
+});
+
+export const collections = { services, projects, faq, testimonials, videos };

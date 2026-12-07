@@ -3,11 +3,12 @@ import Base from '../../layouts/Base.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
 import CtaBand from '../../components/CtaBand.astro';
 import { site } from '../../site.config';
-import { getServices, getPublishedProjects, serviceLabels } from '../../lib/content';
+import { getServices, getPublishedProjects, serviceLabels, getVideos } from '../../lib/content';
 
 const projects = await getPublishedProjects();
 const services = await getServices();
 const labels = await serviceLabels();
+const videos = await getVideos();
 // Only offer filters for categories that have published work (no empty pages).
 const categories = services.filter((s) => projects.some((p) => p.data.categories.some((c) => c.id === s.id)));
 ---
@@ -47,6 +48,37 @@ const categories = services.filter((s) => projects.some((p) => p.data.categories
     </div>
   </section>
 
+  <section id="video-editing" aria-labelledby="video-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="label">Video editing</p>
+        <h2 id="video-title">Edits built to hold attention.</h2>
+        <p>Short-form edits and long-to-short repurposing for Reels, TikTok, Shorts, YouTube and LinkedIn. Tap a video to play it.</p>
+      </div>
+      {videos.length === 0 ? (
+        <div class="empty">
+          <p>Video samples are being added right now. Want to see edits for your kind of content?</p>
+          <a class="btn btn-primary" href="/contact/?service=video-editing">Ask me for samples</a>
+        </div>
+      ) : (
+        <div class="video-grid">
+          {videos.map((v) => (
+            <figure class={'video-item ' + v.orientation}>
+              <button type="button" class="video-facade" data-embed={v.embedUrl} aria-label={'Play video: ' + v.title}>
+                {v.thumbnail && <img src={v.thumbnail} alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" />}
+                <span class="play" aria-hidden="true"></span>
+              </button>
+              <figcaption>
+                <strong>{v.title}</strong>
+                {v.description && <span>{v.description}</span>}
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+
   <CtaBand heading="Want results like these?" />
 </Base>
 
@@ -78,5 +110,18 @@ const categories = services.filter((s) => projects.some((p) => p.data.categories
     }
     const wanted = new URL(location.href).searchParams.get('category');
     if (wanted && buttons.some((b) => b.dataset.filter === wanted)) apply(wanted);
+  }
+
+  // Video showcase: load the Drive player only when the visitor taps play (keeps the page fast).
+  for (const btn of Array.from(document.querySelectorAll<HTMLButtonElement>('.video-facade'))) {
+    btn.addEventListener('click', () => {
+      const frame = document.createElement('iframe');
+      frame.src = btn.dataset.embed || '';
+      frame.title = btn.getAttribute('aria-label') || 'Video';
+      frame.allow = 'autoplay; fullscreen; picture-in-picture';
+      frame.allowFullscreen = true;
+      frame.className = 'video-frame';
+      btn.replaceWith(frame);
+    });
   }
 </script>
