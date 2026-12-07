@@ -340,3 +340,6 @@ h3 { font-size: 1.7rem; }
   .hv-tag { font-size: .74rem; padding: .5rem .75rem; }
   .hv-t2 { right: -4%; }
 }
+
+/* Keep the hero orbit ring from causing sideways scroll on phones */
+.hero { overflow-x: clip; }
