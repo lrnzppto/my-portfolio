@@ -15,14 +15,34 @@ const hasWork = (id: string) => projects.some((p) => p.data.categories.some((c) 
 ---
 <Base>
   <section class="hero">
-    <div class="wrap">
-      <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Lorenz Pepito · Available for new projects</p>
-      <h1>I build it <em>and</em> make it look good</h1>
-      <p class="lede">I'm Lorenz, a Computer Engineer turned creative specialist in the Philippines. I help personal brands, coaches, creators and small businesses with websites, video, design and social media, with the technical depth to fix what's behind them too.</p>
-      <div class="cta">
-        <a class="btn btn-primary" href={site.bookingUrl} target="_blank" rel="noopener">Book a discovery call</a>
-        <a class="btn btn-ghost" href="/work/">See my work</a>
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Lorenz Pepito · Available for new projects</p>
+        <h1>I build it <em>and</em> make it look good</h1>
+        <p class="lede">I'm Lorenz, a Computer Engineer turned creative specialist in the Philippines. I help personal brands, coaches, creators and small businesses with websites, video, design and social media, with the technical depth to fix what's behind them too.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href={site.bookingUrl} target="_blank" rel="noopener">Book a discovery call</a>
+          <a class="btn btn-ghost" href="/work/">See my work</a>
+        </div>
       </div>
+
+      <figure class="hv">
+        <div class="hv-dots" aria-hidden="true"></div>
+        <div class="hv-orbit" aria-hidden="true"></div>
+        <div class="hv-disc" aria-hidden="true"></div>
+        <div class="hv-cut">
+          <img src="/images/lorenz-portrait.webp" alt="Lorenz Pepito" width="820" height="831" fetchpriority="high" decoding="async" />
+        </div>
+        <span class="hv-tag hv-t1">3+ yrs in software dev</span>
+        <span class="hv-tag hv-t2">Web · Video · Design</span>
+        <div class="hv-badge" aria-hidden="true">
+          <svg viewBox="0 0 100 100">
+            <defs><path id="hv-circle" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0" /></defs>
+            <text><textPath href="#hv-circle" textLength="236" lengthAdjust="spacing">CREATIVE WHO CAN ACTUALLY BUILD •</textPath></text>
+          </svg>
+          <b>&lt;/&gt;</b>
+        </div>
+      </figure>
     </div>
   </section>
 
